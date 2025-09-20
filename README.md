@@ -35,7 +35,7 @@ Check out the live application: [PixelFlow Live Demo](https://ornate-beijinho-5b
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/pixelflow.git
+   git clone https://github.com/Ali240301/Unsplash-Gallery.git
    cd pixelflow
 
 Install dependencies:
@@ -115,4 +115,4 @@ Material-UI - For the excellent component library
 📧 Contact:
 
 Mubashir Ali - mubashirali50@gmail.com
-Project Link: https://github.com/your-username/pixelflow
+Project Link: [https://github.com/your-username/pixelflow](https://github.com/Ali240301/Unsplash-Gallery.git)
